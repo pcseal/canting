@@ -1,0 +1,5 @@
+{
+  "name": "Sushi Rush: Simulation",
+  "description": "A restaurant management simulation game where you and a helper manage customers, serve food/drinks, and clean up. Features prioritized AI behavior and interaction mechanics.",
+  "requestFramePermissions": []
+}
